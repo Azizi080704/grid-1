@@ -1,0 +1,26 @@
+img{
+    width: 100%;
+    display: block;
+    height: auto;
+
+}
+
+
+
+@media (min-width: 768px){
+    .grid_1-1{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+.underlayout.jpeg{
+     margin: 20px;
+        padding: 20px;
+}
+
+
+    
